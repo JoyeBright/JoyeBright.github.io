@@ -334,7 +334,7 @@ excerpt: "An overview of my educational activities."
       <div class="teaching-edition">
         <div class="teaching-edition-row">
           Spring 2027
-          <span class="teaching-role">Coordinator</span>
+          <span class="teaching-role">Co-coordinator</span>
         </div>
       </div>
 
