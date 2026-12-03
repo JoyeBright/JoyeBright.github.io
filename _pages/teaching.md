@@ -4,14 +4,14 @@ layout: archive
 classes: wide
 permalink: /teaching/
 author_profile: true
-excerpt: "Teaching experience, course coordination, and master's thesis supervision."
+excerpt: "An overview of my teaching and thesis supervision."
 ---
 
 <style>
 .teaching-page {
   --teaching-border: rgba(128, 128, 128, 0.22);
   --teaching-background: rgba(128, 128, 128, 0.025);
-  font-size: 0.92em;
+  font-size: 0.94em;
   line-height: 1.65;
 }
 
@@ -37,7 +37,7 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
   font-size: 1.05em;
   font-weight: 600;
   margin-top: 1.8rem;
-  margin-bottom: 0.3rem;
+  margin-bottom: 0.4rem;
 }
 
 .teaching-institution a {
@@ -52,12 +52,12 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
 .teaching-location {
   font-size: 0.85em;
   font-weight: 400;
-  opacity: 0.65;
+  opacity: 0.7;
 }
 
 .teaching-program-heading {
-  font-size: 0.85em;
-  opacity: 0.8;
+  font-size: 0.88em;
+  opacity: 0.85;
   margin-bottom: 1rem;
 }
 
@@ -79,28 +79,28 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
 .teaching-card h3 {
   font-size: 1.02em;
   font-weight: 600;
-  line-height: 1.45;
+  line-height: 1.5;
   margin: 0 0 8px;
 }
 
 .teaching-program {
-  font-size: 0.85em;
+  font-size: 0.86em;
   line-height: 1.6;
-  margin-bottom: 5px;
+  margin-bottom: 6px;
   opacity: 0.85;
 }
 
 .teaching-meta {
-  font-size: 0.82em;
+  font-size: 0.83em;
   line-height: 1.65;
-  opacity: 0.7;
+  opacity: 0.75;
 }
 
 .teaching-edition {
   margin-top: 12px;
   padding-top: 12px;
   border-top: 1px solid var(--teaching-border);
-  font-size: 0.86em;
+  font-size: 0.87em;
 }
 
 .teaching-edition-row {
@@ -112,25 +112,24 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
 }
 
 .teaching-role {
-  font-size: 0.9em;
+  font-size: 0.82em;
   font-weight: 500;
   opacity: 0.85;
 }
 
-.teaching-role.current {
-  font-weight: 600;
-  opacity: 1;
+.teaching-edition-row .teaching-role {
+  font-size: 0.92em;
 }
 
 .teaching-upcoming {
   font-size: 0.85em;
   font-style: italic;
-  opacity: 0.7;
+  opacity: 0.75;
 }
 
 .teaching-links {
   margin-top: 12px;
-  font-size: 0.82em;
+  font-size: 0.83em;
 }
 
 .teaching-links a {
@@ -141,14 +140,8 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
   text-decoration: underline;
 }
 
-.teaching-description {
-  font-size: 0.87em;
-  line-height: 1.7;
-  margin-top: 10px;
-}
-
 .teaching-entry {
-  padding: 14px 0;
+  padding: 16px 0;
   border-bottom: 1px solid var(--teaching-border);
 }
 
@@ -175,21 +168,6 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
   margin-bottom: 3px;
 }
 
-.teaching-subheading {
-  font-size: 1em;
-  font-weight: 600;
-  margin-top: 1.6rem;
-  margin-bottom: 0.4rem;
-}
-
-.teaching-note {
-  font-size: 0.75em;
-  opacity: 0.65;
-  margin-top: 2rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--teaching-border);
-}
-
 @media (max-width: 700px) {
   .teaching-grid {
     grid-template-columns: 1fr;
@@ -208,8 +186,7 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
 <div class="teaching-page">
 
   <p class="teaching-intro">
-    Here you can find an overview of my teaching experience,
-    course coordination, and master's thesis supervision.
+    Here you can find an overview of my teaching and thesis supervision.
   </p>
 
   <!-- Master's thesis supervision -->
@@ -234,7 +211,7 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
       </h3>
 
       <div class="teaching-meta">
-        S2026
+        Spring 2026
       </div>
 
       <div class="teaching-links">
@@ -246,7 +223,9 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
     </div>
 
     <div class="teaching-card">
-      <h3>MSc Data Science &amp; Society (DSS)</h3>
+      <h3>
+        MSc Data Science &amp; Society (DSS)
+      </h3>
 
       <div class="teaching-meta">
         2022/23 &ndash; Present
@@ -278,8 +257,6 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
 
   <div class="teaching-grid">
 
-    <!-- Programming with C/C++ -->
-
     <div class="teaching-card">
       <h3>Programming with C/C++</h3>
 
@@ -288,31 +265,22 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
       </div>
 
       <div class="teaching-meta">
-        Semester course &middot; Fall
+        Semester course
       </div>
 
       <div class="teaching-edition">
         <div class="teaching-edition-row">
-          <strong>F2026</strong>
-          <span class="teaching-role current">
+          <strong>Fall 2026</strong>
+          <span class="teaching-role">
             Coordinator
           </span>
         </div>
       </div>
 
       <div class="teaching-edition">
-        <strong>
-          F2025 &middot; F2024 &middot;
-          F2023 &middot; F2021
-        </strong>
-
-        <div class="teaching-role">
-          Co-lecturer
-        </div>
+        Fall 2025, 2024, 2023, 2021
       </div>
     </div>
-
-    <!-- Reproducibility and model deployment -->
 
     <div class="teaching-card">
       <h3>RS: Reproducibility &amp; Model Deployment</h3>
@@ -322,22 +290,22 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
       </div>
 
       <div class="teaching-meta">
-        Block course &middot; Co-lecturer
+        Block course
       </div>
 
       <div class="teaching-edition">
         <div class="teaching-edition-row">
-          <strong>2026/27 &middot; Block 3</strong>
+          2026/27 &middot; Block 3
           <span class="teaching-upcoming">Upcoming</span>
         </div>
       </div>
 
       <div class="teaching-edition">
-        <strong>2026/27 &middot; Block 1</strong>
+        2026/27 &middot; Block 1
       </div>
 
       <div class="teaching-edition">
-        <strong>2025/26 &middot; Block 1</strong>
+        2025/26 &middot; Block 1
       </div>
 
       <div class="teaching-links">
@@ -348,22 +316,20 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
       </div>
     </div>
 
-    <!-- Advanced programming -->
-
     <div class="teaching-card">
       <h3>Advanced Programming for CSAI</h3>
 
       <div class="teaching-program">
-        Cognitive Science &amp; Artificial Intelligence (CSAI)
+        BSc Cognitive Science &amp; Artificial Intelligence (CSAI)
       </div>
 
       <div class="teaching-meta">
-        Semester course &middot; Spring
+        Semester course
       </div>
 
       <div class="teaching-edition">
         <div class="teaching-edition-row">
-          <strong>S2026</strong>
+          <strong>Spring 2026</strong>
           <span class="teaching-role">
             Co-coordinator
           </span>
@@ -395,7 +361,11 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
       <h3>Principles of Data Mining</h3>
 
       <div class="teaching-meta">
-        S2020
+        Spring 2020
+      </div>
+
+      <div class="teaching-role">
+        Coordinator
       </div>
     </div>
 
@@ -403,7 +373,11 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
       <h3>Natural Language Processing</h3>
 
       <div class="teaching-meta">
-        F2019
+        Fall 2019
+      </div>
+
+      <div class="teaching-role">
+        Coordinator
       </div>
 
       <div class="teaching-links">
@@ -418,7 +392,11 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
       <h3>Database Lab</h3>
 
       <div class="teaching-meta">
-        S2019
+        Spring 2019
+      </div>
+
+      <div class="teaching-role">
+        Coordinator
       </div>
 
       <div class="teaching-links">
@@ -433,7 +411,12 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
       <h3>Operating Systems Lab</h3>
 
       <div class="teaching-meta">
-        S2019 &middot; F2018 &middot; S2018
+        Spring 2019<br>
+        Fall and Spring 2018
+      </div>
+
+      <div class="teaching-role">
+        Coordinator
       </div>
 
       <div class="teaching-links">
@@ -448,66 +431,11 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
       <h3>Computer Workshop</h3>
 
       <div class="teaching-meta">
-        F2017 &middot; S2017
-      </div>
-    </div>
-
-  </div>
-
-  <!-- Teaching assistant experience -->
-
-  <h2>Teaching Assistant Experience</h2>
-
-  <div class="teaching-institution">
-    <a href="http://ce.guilan.ac.ir"
-       target="_blank" rel="noopener noreferrer">
-      University of Guilan
-    </a>
-    <span class="teaching-location">
-      &middot; Iran
-    </span>
-  </div>
-
-  <div class="teaching-grid">
-
-    <div class="teaching-card">
-      <h3>Natural Language Processing</h3>
-
-      <div class="teaching-meta">
-        2019
+        Fall and Spring 2017
       </div>
 
-      <div class="teaching-description">
-        Assessed student-implemented sentiment analysis systems.
-      </div>
-
-      <div class="teaching-edition">
-        Course instructor:
-        <a href="https://nlp.guilan.ac.ir/mirroshandel"
-           target="_blank" rel="noopener noreferrer">
-          Dr. S. A. Mirroshandel
-        </a>
-      </div>
-    </div>
-
-    <div class="teaching-card">
-      <h3>Leading Apprenticeship Programs</h3>
-
-      <div class="teaching-meta">
-        2018
-      </div>
-
-      <div class="teaching-description">
-        Focused on implementing a distributed system
-        using the Message Passing Interface (MPI).
-      </div>
-
-      <div class="teaching-edition">
-        Course instructor:
-        <a href="https://staff.guilan.ac.ir/ahmadifar/"
-           target="_blank" rel="noopener noreferrer">
-          Dr. Hamidreza AhmadiFar
-        </a>
+      <div class="teaching-role">
+        Coordinator
       </div>
     </div>
 
@@ -516,44 +444,6 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
   <!-- Additional teaching experience -->
 
   <h2>Additional Teaching Experience</h2>
-
-  <div class="teaching-subheading">
-    English Language Courses
-  </div>
-
-  <div class="teaching-entry">
-    <div class="teaching-entry-title">
-      Manesh Educational Complex
-    </div>
-
-    <div class="teaching-meta">
-      Golsar, Rasht, Iran &middot; 2018
-    </div>
-
-    <ul class="teaching-course-list">
-      <li>Daily Conversation</li>
-    </ul>
-  </div>
-
-  <div class="teaching-entry">
-    <div class="teaching-entry-title">
-      Dr. Armin and Alborz Foreign Language Institute
-    </div>
-
-    <div class="teaching-meta">
-      Rasht, Iran &middot; 2011&ndash;2017
-    </div>
-
-    <ul class="teaching-course-list">
-      <li>IELTS Preparation</li>
-      <li>American English File (AEF) Series</li>
-      <li>University Entrance Exam Preparation</li>
-    </ul>
-  </div>
-
-  <div class="teaching-subheading">
-    Computer &amp; Technical Courses
-  </div>
 
   <div class="teaching-entry">
     <div class="teaching-entry-title">
@@ -582,10 +472,6 @@ excerpt: "Teaching experience, course coordination, and master's thesis supervis
     <ul class="teaching-course-list">
       <li>Fundamentals of Computer Science</li>
     </ul>
-  </div>
-
-  <div class="teaching-note">
-    F = Fall semester; S = Spring semester.
   </div>
 
 </div>
