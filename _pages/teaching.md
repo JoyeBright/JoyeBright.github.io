@@ -362,7 +362,7 @@ excerpt: "An overview of my educational activities."
 
   <div class="teaching-program-heading">
     Department of Computer Engineering<br>
-    BSc in Computer Science (Software Engineering)
+    BSc in Computer Engineering (Software Engineering)
   </div>
 
   <div class="teaching-grid compact">
@@ -437,9 +437,9 @@ excerpt: "An overview of my educational activities."
   </div>
 
   <p class="teaching-note">
-    Additional experience teaching English at several language
-    institutes and through private classes, including
-    conversational English and IELTS preparation.
+    I have also taught English at several language institutes
+    and in private classes, with a focus on everyday
+    conversation and IELTS preparation.
   </p>
 
 </div>
