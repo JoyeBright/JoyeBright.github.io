@@ -196,9 +196,9 @@ excerpt: "An overview of my teaching and thesis supervision."
     Here you can find an overview of my teaching and thesis supervision.
   </p>
 
-  <!-- Master's thesis supervision -->
+  <!-- Thesis Supervision -->
 
-  <h2>Master's Thesis Supervision</h2>
+  <h2>Thesis Supervision</h2>
 
   <div class="teaching-institution">
     <a href="https://www.tilburguniversity.edu/"
@@ -216,9 +216,11 @@ excerpt: "An overview of my teaching and thesis supervision."
       <h3>
         MSc Cognitive Science &amp; Artificial Intelligence (CSAI)
       </h3>
+
       <div class="teaching-meta">
         Spring 2026
       </div>
+
       <div class="teaching-links">
         <a href="https://www.tilburguniversity.edu/education/masters-programs/cognitive-science-and-artificial-intelligence"
            target="_blank" rel="noopener noreferrer">
@@ -229,9 +231,11 @@ excerpt: "An overview of my teaching and thesis supervision."
 
     <div class="teaching-card">
       <h3>MSc Data Science &amp; Society (DSS)</h3>
+
       <div class="teaching-meta">
         2022/23 &ndash; Present
       </div>
+
       <div class="teaching-links">
         <a href="https://www.tilburguniversity.edu/education/masters-programs/data-science-and-society"
            target="_blank" rel="noopener noreferrer">
@@ -242,7 +246,7 @@ excerpt: "An overview of my teaching and thesis supervision."
 
   </div>
 
-  <!-- Academic teaching -->
+  <!-- Academic Teaching -->
 
   <h2>Academic Teaching</h2>
 
@@ -384,7 +388,7 @@ excerpt: "An overview of my teaching and thesis supervision."
 
   </div>
 
-  <!-- Additional teaching experience -->
+  <!-- Additional Teaching Experience -->
 
   <h2>Additional Teaching Experience</h2>
 
