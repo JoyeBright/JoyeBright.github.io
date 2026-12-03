@@ -4,70 +4,40 @@ layout: archive
 classes: wide
 permalink: /teaching/
 author_profile: true
-excerpt: "Teaching, thesis supervision, and course coordination across artificial intelligence, computer science, and programming."
+excerpt: "Teaching experience, course coordination, and master's thesis supervision."
 ---
 
 <style>
 .teaching-page {
-  --teaching-accent: #5685b5;
   --teaching-border: rgba(128, 128, 128, 0.22);
-  --teaching-muted: #888;
-  --teaching-surface: rgba(128, 128, 128, 0.045);
-  font-size: 0.9em;
+  --teaching-background: rgba(128, 128, 128, 0.025);
+  font-size: 0.92em;
+  line-height: 1.65;
+}
+
+.teaching-page * {
+  box-sizing: border-box;
 }
 
 .teaching-intro {
-  font-size: 1.05em;
+  margin-bottom: 2rem;
   line-height: 1.8;
-  opacity: 0.85;
-  margin-bottom: 1.8rem;
 }
-
-/* Overview statistics */
-
-.teaching-stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 12px;
-  margin: 1.5rem 0 2.5rem;
-}
-
-.teaching-stat {
-  text-align: center;
-  padding: 20px 10px;
-  background: var(--teaching-surface);
-  border: 1px solid var(--teaching-border);
-  border-radius: 12px;
-}
-
-.teaching-stat strong {
-  display: block;
-  font-size: 1.8em;
-  font-weight: 700;
-  color: var(--teaching-accent);
-}
-
-.teaching-stat span {
-  font-size: 0.8em;
-  opacity: 0.75;
-}
-
-/* Section headings */
 
 .teaching-page h2 {
+  font-size: 1.4em;
+  font-weight: 600;
   margin-top: 2.5rem;
-  padding-bottom: 0.6rem;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--teaching-border);
-  font-size: 1.45em;
 }
 
 .teaching-institution {
-  margin: 1.6rem 0 0.9rem;
-  font-size: 0.76em;
+  font-size: 1.05em;
   font-weight: 600;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  opacity: 0.7;
+  margin-top: 1.8rem;
+  margin-bottom: 0.3rem;
 }
 
 .teaching-institution a {
@@ -75,112 +45,150 @@ excerpt: "Teaching, thesis supervision, and course coordination across artificia
   text-decoration: none;
 }
 
-/* Course cards */
+.teaching-institution a:hover {
+  text-decoration: underline;
+}
+
+.teaching-location {
+  font-size: 0.85em;
+  font-weight: 400;
+  opacity: 0.65;
+}
+
+.teaching-program-heading {
+  font-size: 0.85em;
+  opacity: 0.8;
+  margin-bottom: 1rem;
+}
 
 .teaching-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
+  margin-top: 1rem;
   margin-bottom: 1.5rem;
 }
 
 .teaching-card {
   padding: 18px 20px;
   border: 1px solid var(--teaching-border);
-  border-radius: 10px;
-  background: var(--teaching-surface);
-  transition: transform 0.2s ease,
-              border-color 0.2s ease,
-              box-shadow 0.2s ease;
-}
-
-.teaching-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--teaching-accent);
-  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  background: var(--teaching-background);
 }
 
 .teaching-card h3 {
   font-size: 1.02em;
-  font-weight: 650;
+  font-weight: 600;
   line-height: 1.45;
   margin: 0 0 8px;
 }
 
-.teaching-meta {
-  font-size: 0.8em;
-  opacity: 0.7;
-  line-height: 1.6;
-}
-
-.teaching-description {
+.teaching-program {
   font-size: 0.85em;
-  line-height: 1.65;
-  margin-top: 10px;
+  line-height: 1.6;
+  margin-bottom: 5px;
   opacity: 0.85;
 }
 
-/* Role badges */
+.teaching-meta {
+  font-size: 0.82em;
+  line-height: 1.65;
+  opacity: 0.7;
+}
 
-.teaching-badge {
-  display: inline-block;
-  padding: 3px 10px;
-  margin: 10px 4px 0 0;
-  border-radius: 5px;
-  font-size: 0.72em;
+.teaching-edition {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--teaching-border);
+  font-size: 0.86em;
+}
+
+.teaching-edition-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+
+.teaching-role {
+  font-size: 0.9em;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.teaching-role.current {
   font-weight: 600;
-  background: rgba(86, 133, 181, 0.12);
-  color: var(--teaching-accent);
+  opacity: 1;
 }
 
-.teaching-badge.supervision {
-  background: rgba(46, 160, 110, 0.12);
-  color: #35976d;
+.teaching-upcoming {
+  font-size: 0.85em;
+  font-style: italic;
+  opacity: 0.7;
 }
-
-/* Resource links */
 
 .teaching-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
   margin-top: 12px;
-  font-size: 0.8em;
+  font-size: 0.82em;
 }
 
 .teaching-links a {
-  text-decoration: none !important;
-  font-weight: 500;
+  text-decoration: none;
 }
 
 .teaching-links a:hover {
-  text-decoration: underline !important;
+  text-decoration: underline;
 }
 
-.teaching-links i {
-  margin-right: 4px;
+.teaching-description {
+  font-size: 0.87em;
+  line-height: 1.7;
+  margin-top: 10px;
 }
 
-/* Earlier teaching experience */
-
-.teaching-compact {
+.teaching-entry {
   padding: 14px 0;
   border-bottom: 1px solid var(--teaching-border);
 }
 
-.teaching-compact:last-child {
+.teaching-entry:last-child {
   border-bottom: none;
 }
 
-.teaching-compact strong {
-  font-size: 0.95em;
+.teaching-entry-title {
+  font-size: 0.96em;
+  font-weight: 600;
 }
 
-.teaching-compact .teaching-meta {
+.teaching-entry .teaching-meta {
   margin-top: 4px;
 }
 
-/* Responsive layout */
+.teaching-course-list {
+  margin: 8px 0 0 !important;
+  padding-left: 18px !important;
+  font-size: 0.88em;
+}
+
+.teaching-course-list li {
+  margin-bottom: 3px;
+}
+
+.teaching-subheading {
+  font-size: 1em;
+  font-weight: 600;
+  margin-top: 1.6rem;
+  margin-bottom: 0.4rem;
+}
+
+.teaching-note {
+  font-size: 0.75em;
+  opacity: 0.65;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--teaching-border);
+}
 
 @media (max-width: 700px) {
   .teaching-grid {
@@ -191,22 +199,8 @@ excerpt: "Teaching, thesis supervision, and course coordination across artificia
     padding: 16px;
   }
 
-  .teaching-stat {
-    padding: 14px 6px;
-  }
-
-  .teaching-stat span {
-    font-size: 0.7em;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .teaching-card {
-    transition: none;
-  }
-
-  .teaching-card:hover {
-    transform: none;
+  .teaching-page h2 {
+    font-size: 1.25em;
   }
 }
 </style>
@@ -214,230 +208,304 @@ excerpt: "Teaching, thesis supervision, and course coordination across artificia
 <div class="teaching-page">
 
   <p class="teaching-intro">
-    My teaching experience spans artificial intelligence,
-    computer science, and programming, with involvement in
-    course coordination, curriculum delivery, and master's
-    thesis supervision.
+    Here you can find an overview of my teaching experience,
+    course coordination, and master's thesis supervision.
   </p>
 
-  <div class="teaching-stats">
-    <div class="teaching-stat">
-      <strong>8+</strong>
-      <span>Academic Courses</span>
-    </div>
-    <div class="teaching-stat">
-      <strong>2</strong>
-      <span>MSc Programmes</span>
-    </div>
-    <div class="teaching-stat">
-      <strong>2</strong>
-      <span>Universities</span>
-    </div>
+  <!-- Master's thesis supervision -->
+
+  <h2>Master's Thesis Supervision</h2>
+
+  <div class="teaching-institution">
+    <a href="https://www.tilburguniversity.edu/"
+       target="_blank" rel="noopener noreferrer">
+      Tilburg University
+    </a>
+    <span class="teaching-location">
+      &middot; The Netherlands
+    </span>
   </div>
-
-  <!-- THESIS SUPERVISION -->
-
-  <h2>
-    <i class="fas fa-graduation-cap"></i>
-    Thesis Supervision
-  </h2>
 
   <div class="teaching-grid">
 
     <div class="teaching-card">
-      <h3>Cognitive Science &amp; Artificial Intelligence</h3>
+      <h3>
+        MSc Cognitive Science &amp; Artificial Intelligence (CSAI)
+      </h3>
+
       <div class="teaching-meta">
-        Tilburg University &middot; Spring 2026
+        S2026
       </div>
-      <span class="teaching-badge supervision">
-        MSc Supervision
-      </span>
+
       <div class="teaching-links">
         <a href="https://www.tilburguniversity.edu/education/masters-programs/cognitive-science-and-artificial-intelligence"
            target="_blank" rel="noopener noreferrer">
-          <i class="fas fa-external-link-alt"></i>
-          Programme details
+          Program details &#8599;
         </a>
       </div>
     </div>
 
     <div class="teaching-card">
-      <h3>Data Science &amp; Society</h3>
+      <h3>MSc Data Science &amp; Society (DSS)</h3>
+
       <div class="teaching-meta">
-        Tilburg University &middot; 2022/23 – Present
+        2022/23 &ndash; Present
       </div>
-      <span class="teaching-badge supervision">
-        MSc Supervision
-      </span>
+
       <div class="teaching-links">
         <a href="https://www.tilburguniversity.edu/education/masters-programs/data-science-and-society"
            target="_blank" rel="noopener noreferrer">
-          <i class="fas fa-external-link-alt"></i>
-          Programme details
+          Program details &#8599;
         </a>
       </div>
     </div>
 
   </div>
 
-  <!-- ACADEMIC TEACHING -->
+  <!-- Academic teaching -->
 
-  <h2>
-    <i class="fas fa-chalkboard-teacher"></i>
-    Academic Teaching
-  </h2>
+  <h2>Academic Teaching</h2>
 
   <div class="teaching-institution">
     <a href="https://www.tilburguniversity.edu/about/schools/tshd/departments/dca"
        target="_blank" rel="noopener noreferrer">
       Tilburg University
     </a>
-    &middot; The Netherlands
+    <span class="teaching-location">
+      &middot; The Netherlands
+    </span>
   </div>
 
   <div class="teaching-grid">
 
+    <!-- Programming with C/C++ -->
+
     <div class="teaching-card">
-      <h3>Advanced Programming for CSAI</h3>
-      <div class="teaching-meta">
-        2025/26 &middot; Semester 2
+      <h3>Programming with C/C++</h3>
+
+      <div class="teaching-program">
+        BSc Cognitive Science &amp; Artificial Intelligence (CSAI)
       </div>
-      <span class="teaching-badge">Co-coordinator</span>
+
+      <div class="teaching-meta">
+        Semester course &middot; Fall
+      </div>
+
+      <div class="teaching-edition">
+        <div class="teaching-edition-row">
+          <strong>F2026</strong>
+          <span class="teaching-role current">
+            Coordinator
+          </span>
+        </div>
+      </div>
+
+      <div class="teaching-edition">
+        <strong>
+          F2025 &middot; F2024 &middot;
+          F2023 &middot; F2021
+        </strong>
+
+        <div class="teaching-role">
+          Co-lecturer
+        </div>
+      </div>
     </div>
+
+    <!-- Reproducibility and model deployment -->
 
     <div class="teaching-card">
       <h3>RS: Reproducibility &amp; Model Deployment</h3>
-      <div class="teaching-meta">
-        2025/26 &middot; Semester 1, Block 1
+
+      <div class="teaching-program">
+        MSc Data Science &amp; Society (DSS)
       </div>
+
+      <div class="teaching-meta">
+        Block course &middot; Co-lecturer
+      </div>
+
+      <div class="teaching-edition">
+        <div class="teaching-edition-row">
+          <strong>2026/27 &middot; Block 3</strong>
+          <span class="teaching-upcoming">Upcoming</span>
+        </div>
+      </div>
+
+      <div class="teaching-edition">
+        <strong>2026/27 &middot; Block 1</strong>
+      </div>
+
+      <div class="teaching-edition">
+        <strong>2025/26 &middot; Block 1</strong>
+      </div>
+
       <div class="teaching-links">
         <a href="https://cmry.notion.site/Reproducibility-Model-Deployment-Course-Page-250a9a4bdc13804082c7cacc8e2ab2ae"
            target="_blank" rel="noopener noreferrer">
-          <i class="fas fa-external-link-alt"></i>
-          Course page
+          Course page &#8599;
         </a>
       </div>
     </div>
 
+    <!-- Advanced programming -->
+
     <div class="teaching-card">
-      <h3>Programming with C/C++</h3>
-      <div class="teaching-meta">
-        2021/22 – Present
+      <h3>Advanced Programming for CSAI</h3>
+
+      <div class="teaching-program">
+        Cognitive Science &amp; Artificial Intelligence (CSAI)
       </div>
-      <span class="teaching-badge">Coordinator</span>
+
+      <div class="teaching-meta">
+        Semester course &middot; Spring
+      </div>
+
+      <div class="teaching-edition">
+        <div class="teaching-edition-row">
+          <strong>S2026</strong>
+          <span class="teaching-role">
+            Co-coordinator
+          </span>
+        </div>
+      </div>
     </div>
 
   </div>
+
+  <!-- University of Guilan -->
 
   <div class="teaching-institution">
     <a href="http://ce.guilan.ac.ir"
        target="_blank" rel="noopener noreferrer">
       University of Guilan
     </a>
-    &middot; Iran
+    <span class="teaching-location">
+      &middot; Iran
+    </span>
+  </div>
+
+  <div class="teaching-program-heading">
+    BSc in Computer Engineering / Software Engineering
   </div>
 
   <div class="teaching-grid">
 
     <div class="teaching-card">
       <h3>Principles of Data Mining</h3>
+
       <div class="teaching-meta">
-        2020 &middot; Semester 2
+        S2020
       </div>
     </div>
 
     <div class="teaching-card">
       <h3>Natural Language Processing</h3>
+
       <div class="teaching-meta">
-        2019 &middot; Semester 1
+        F2019
       </div>
+
       <div class="teaching-links">
         <a href="https://github.com/JoyeBright/NLP981"
            target="_blank" rel="noopener noreferrer">
-          <i class="fab fa-github"></i>
-          Course repository
+          Course repository (NLP981) &#8599;
         </a>
       </div>
     </div>
 
     <div class="teaching-card">
       <h3>Database Lab</h3>
+
       <div class="teaching-meta">
-        2019 &middot; Semester 2
+        S2019
       </div>
+
       <div class="teaching-links">
         <a href="https://github.com/JoyeBright/DBLab"
            target="_blank" rel="noopener noreferrer">
-          <i class="fab fa-github"></i>
-          Course repository
+          Course repository (DBLab972) &#8599;
         </a>
       </div>
     </div>
 
     <div class="teaching-card">
       <h3>Operating Systems Lab</h3>
+
       <div class="teaching-meta">
-        2018 &middot; Semesters 1 &amp; 2<br>
-        2019 &middot; Semester 2
+        S2019 &middot; F2018 &middot; S2018
       </div>
+
       <div class="teaching-links">
         <a href="https://github.com/JoyeBright/OSLab"
            target="_blank" rel="noopener noreferrer">
-          <i class="fab fa-github"></i>
-          Course repository
+          Course repository (OSLab972) &#8599;
         </a>
       </div>
     </div>
 
     <div class="teaching-card">
       <h3>Computer Workshop</h3>
+
       <div class="teaching-meta">
-        2017 &middot; Semesters 1 &amp; 2
+        F2017 &middot; S2017
       </div>
     </div>
 
   </div>
 
-  <!-- TEACHING ASSISTANT EXPERIENCE -->
+  <!-- Teaching assistant experience -->
 
-  <h2>
-    <i class="fas fa-users"></i>
-    Teaching Assistant Experience
-  </h2>
+  <h2>Teaching Assistant Experience</h2>
 
   <div class="teaching-institution">
-    University of Guilan &middot; Iran
+    <a href="http://ce.guilan.ac.ir"
+       target="_blank" rel="noopener noreferrer">
+      University of Guilan
+    </a>
+    <span class="teaching-location">
+      &middot; Iran
+    </span>
   </div>
 
   <div class="teaching-grid">
 
     <div class="teaching-card">
       <h3>Natural Language Processing</h3>
-      <div class="teaching-meta">2019</div>
-      <div class="teaching-description">
-        Assessed student-implemented sentiment
-        analysis systems.
+
+      <div class="teaching-meta">
+        2019
       </div>
-      <div class="teaching-links">
+
+      <div class="teaching-description">
+        Assessed student-implemented sentiment analysis systems.
+      </div>
+
+      <div class="teaching-edition">
+        Course instructor:
         <a href="https://nlp.guilan.ac.ir/mirroshandel"
            target="_blank" rel="noopener noreferrer">
-          <i class="fas fa-user"></i>
           Dr. S. A. Mirroshandel
         </a>
       </div>
     </div>
 
     <div class="teaching-card">
-      <h3>Leading Apprenticeship Programmes</h3>
-      <div class="teaching-meta">2018</div>
+      <h3>Leading Apprenticeship Programs</h3>
+
+      <div class="teaching-meta">
+        2018
+      </div>
+
       <div class="teaching-description">
-        Focused on implementing distributed systems
+        Focused on implementing a distributed system
         using the Message Passing Interface (MPI).
       </div>
-      <div class="teaching-links">
+
+      <div class="teaching-edition">
+        Course instructor:
         <a href="https://staff.guilan.ac.ir/ahmadifar/"
            target="_blank" rel="noopener noreferrer">
-          <i class="fas fa-user"></i>
           Dr. Hamidreza AhmadiFar
         </a>
       </div>
@@ -445,54 +513,79 @@ excerpt: "Teaching, thesis supervision, and course coordination across artificia
 
   </div>
 
-  <!-- ADDITIONAL TEACHING EXPERIENCE -->
+  <!-- Additional teaching experience -->
 
-  <h2>
-    <i class="fas fa-book-open"></i>
-    Additional Teaching Experience
-  </h2>
+  <h2>Additional Teaching Experience</h2>
 
-  <div class="teaching-institution">
-    English Language Education
+  <div class="teaching-subheading">
+    English Language Courses
   </div>
 
-  <div class="teaching-compact">
-    <strong>
-      IELTS Preparation, American English File (AEF),
-      and University Entrance Exam Preparation
-    </strong>
+  <div class="teaching-entry">
+    <div class="teaching-entry-title">
+      Manesh Educational Complex
+    </div>
+
     <div class="teaching-meta">
+      Golsar, Rasht, Iran &middot; 2018
+    </div>
+
+    <ul class="teaching-course-list">
+      <li>Daily Conversation</li>
+    </ul>
+  </div>
+
+  <div class="teaching-entry">
+    <div class="teaching-entry-title">
       Dr. Armin and Alborz Foreign Language Institute
-      <br>
-      Rasht, Iran &middot; 2011–2017
     </div>
-  </div>
 
-  <div class="teaching-compact">
-    <strong>Daily Conversation</strong>
     <div class="teaching-meta">
-      Manesh Educational Complex, Golsar
-      <br>
-      Rasht, Iran &middot; 2018
+      Rasht, Iran &middot; 2011&ndash;2017
     </div>
+
+    <ul class="teaching-course-list">
+      <li>IELTS Preparation</li>
+      <li>American English File (AEF) Series</li>
+      <li>University Entrance Exam Preparation</li>
+    </ul>
   </div>
 
-  <div class="teaching-institution">
-    Computer Science &amp; Technical Education
+  <div class="teaching-subheading">
+    Computer &amp; Technical Courses
   </div>
 
-  <div class="teaching-compact">
-    <strong>Web Development &amp; PHP Programming</strong>
+  <div class="teaching-entry">
+    <div class="teaching-entry-title">
+      Gilro.co
+    </div>
+
     <div class="teaching-meta">
-      Gilro.co, Rasht, Iran &middot; 2016–2017
+      Rasht, Iran &middot; 2016&ndash;2017
     </div>
+
+    <ul class="teaching-course-list">
+      <li>Web Development</li>
+      <li>PHP Programming</li>
+    </ul>
   </div>
 
-  <div class="teaching-compact">
-    <strong>Fundamentals of Computer Science</strong>
-    <div class="teaching-meta">
-      Fanikaran (Iran TVTO), Rasht, Iran &middot; 2013
+  <div class="teaching-entry">
+    <div class="teaching-entry-title">
+      Fanikaran (Iran TVTO)
     </div>
+
+    <div class="teaching-meta">
+      Rasht, Iran &middot; 2013
+    </div>
+
+    <ul class="teaching-course-list">
+      <li>Fundamentals of Computer Science</li>
+    </ul>
+  </div>
+
+  <div class="teaching-note">
+    F = Fall semester; S = Spring semester.
   </div>
 
 </div>
