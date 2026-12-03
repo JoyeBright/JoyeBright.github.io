@@ -4,7 +4,7 @@ layout: archive
 classes: wide
 permalink: /teaching/
 author_profile: true
-excerpt: "An overview of my teaching and thesis supervision."
+excerpt: "An overview of my educational activities."
 ---
 
 <style>
@@ -168,6 +168,14 @@ excerpt: "An overview of my teaching and thesis supervision."
   margin-top: 5px;
 }
 
+.teaching-note {
+  font-size: 0.83em;
+  line-height: 1.6;
+  opacity: 0.8;
+  margin-top: 14px;
+  margin-bottom: 0;
+}
+
 @media (max-width: 900px) {
   .teaching-grid.compact {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -193,7 +201,7 @@ excerpt: "An overview of my teaching and thesis supervision."
 <div class="teaching-page">
 
   <p class="teaching-intro">
-    Here you can find an overview of my teaching and thesis supervision.
+    Here you can find an overview of my educational activities.
   </p>
 
   <!-- Thesis Supervision -->
@@ -325,6 +333,13 @@ excerpt: "An overview of my teaching and thesis supervision."
 
       <div class="teaching-edition">
         <div class="teaching-edition-row">
+          Spring 2027
+          <span class="teaching-role">Coordinator</span>
+        </div>
+      </div>
+
+      <div class="teaching-edition">
+        <div class="teaching-edition-row">
           Spring 2026
           <span class="teaching-role">Co-coordinator</span>
         </div>
@@ -346,7 +361,8 @@ excerpt: "An overview of my teaching and thesis supervision."
   </div>
 
   <div class="teaching-program-heading">
-    BSc in Computer Engineering / Software Engineering
+    Department of Computer Engineering<br>
+    BSc in Computer Science (Software Engineering)
   </div>
 
   <div class="teaching-grid compact">
@@ -419,5 +435,11 @@ excerpt: "An overview of my teaching and thesis supervision."
       Fundamentals of Computer Science
     </div>
   </div>
+
+  <p class="teaching-note">
+    Additional experience teaching English at several language
+    institutes and through private classes, including
+    conversational English and IELTS preparation.
+  </p>
 
 </div>
