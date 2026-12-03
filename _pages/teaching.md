@@ -10,9 +10,8 @@ excerpt: "An overview of my teaching and thesis supervision."
 <style>
 .teaching-page {
   --teaching-border: rgba(128, 128, 128, 0.22);
-  --teaching-background: rgba(128, 128, 128, 0.025);
   font-size: 0.94em;
-  line-height: 1.65;
+  line-height: 1.6;
 }
 
 .teaching-page * {
@@ -20,24 +19,23 @@ excerpt: "An overview of my teaching and thesis supervision."
 }
 
 .teaching-intro {
-  margin-bottom: 2rem;
-  line-height: 1.8;
+  margin-bottom: 1.5rem;
 }
 
 .teaching-page h2 {
-  font-size: 1.4em;
+  font-size: 1.35em;
   font-weight: 600;
-  margin-top: 2.5rem;
-  margin-bottom: 1.2rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
   padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--teaching-border);
 }
 
 .teaching-institution {
-  font-size: 1.05em;
+  font-size: 1em;
   font-weight: 600;
-  margin-top: 1.8rem;
-  margin-bottom: 0.4rem;
+  margin-top: 1.4rem;
+  margin-bottom: 0.3rem;
 }
 
 .teaching-institution a {
@@ -56,51 +54,56 @@ excerpt: "An overview of my teaching and thesis supervision."
 }
 
 .teaching-program-heading {
-  font-size: 0.88em;
+  font-size: 0.85em;
   opacity: 0.85;
-  margin-bottom: 1rem;
+  margin-bottom: 0.8rem;
 }
 
 .teaching-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 1rem;
-  margin-bottom: 1.5rem;
+  align-items: start;
+  gap: 10px;
+  margin-top: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+
+.teaching-grid.compact {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .teaching-card {
-  padding: 18px 20px;
+  padding: 12px 14px;
   border: 1px solid var(--teaching-border);
-  border-radius: 8px;
-  background: var(--teaching-background);
+  border-radius: 6px;
+  background: transparent;
 }
 
 .teaching-card h3 {
-  font-size: 1.02em;
+  font-size: 0.98em;
   font-weight: 600;
-  line-height: 1.5;
-  margin: 0 0 8px;
+  line-height: 1.45;
+  margin: 0 0 6px;
 }
 
 .teaching-program {
-  font-size: 0.86em;
-  line-height: 1.6;
-  margin-bottom: 6px;
+  font-size: 0.84em;
+  line-height: 1.5;
+  margin-bottom: 5px;
   opacity: 0.85;
 }
 
 .teaching-meta {
   font-size: 0.83em;
-  line-height: 1.65;
+  line-height: 1.5;
   opacity: 0.75;
 }
 
 .teaching-edition {
-  margin-top: 12px;
-  padding-top: 12px;
+  margin-top: 8px;
+  padding-top: 8px;
   border-top: 1px solid var(--teaching-border);
-  font-size: 0.87em;
+  font-size: 0.85em;
 }
 
 .teaching-edition-row {
@@ -108,17 +111,19 @@ excerpt: "An overview of my teaching and thesis supervision."
   justify-content: space-between;
   align-items: baseline;
   flex-wrap: wrap;
-  gap: 4px 12px;
+  gap: 3px 10px;
 }
 
 .teaching-role {
   font-size: 0.82em;
   font-weight: 500;
+  margin-top: 3px;
   opacity: 0.85;
 }
 
 .teaching-edition-row .teaching-role {
   font-size: 0.92em;
+  margin-top: 0;
 }
 
 .teaching-upcoming {
@@ -128,8 +133,8 @@ excerpt: "An overview of my teaching and thesis supervision."
 }
 
 .teaching-links {
-  margin-top: 12px;
-  font-size: 0.83em;
+  margin-top: 6px;
+  font-size: 0.8em;
 }
 
 .teaching-links a {
@@ -141,7 +146,7 @@ excerpt: "An overview of my teaching and thesis supervision."
 }
 
 .teaching-entry {
-  padding: 16px 0;
+  padding: 12px 0;
   border-bottom: 1px solid var(--teaching-border);
 }
 
@@ -155,30 +160,32 @@ excerpt: "An overview of my teaching and thesis supervision."
 }
 
 .teaching-entry .teaching-meta {
-  margin-top: 4px;
+  margin-top: 3px;
 }
 
-.teaching-course-list {
-  margin: 8px 0 0 !important;
-  padding-left: 18px !important;
+.teaching-entry-courses {
   font-size: 0.88em;
+  margin-top: 5px;
 }
 
-.teaching-course-list li {
-  margin-bottom: 3px;
+@media (max-width: 900px) {
+  .teaching-grid.compact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
-@media (max-width: 700px) {
-  .teaching-grid {
+@media (max-width: 550px) {
+  .teaching-grid,
+  .teaching-grid.compact {
     grid-template-columns: 1fr;
   }
 
   .teaching-card {
-    padding: 16px;
+    padding: 10px 12px;
   }
 
   .teaching-page h2 {
-    font-size: 1.25em;
+    font-size: 1.2em;
   }
 }
 </style>
@@ -209,11 +216,9 @@ excerpt: "An overview of my teaching and thesis supervision."
       <h3>
         MSc Cognitive Science &amp; Artificial Intelligence (CSAI)
       </h3>
-
       <div class="teaching-meta">
         Spring 2026
       </div>
-
       <div class="teaching-links">
         <a href="https://www.tilburguniversity.edu/education/masters-programs/cognitive-science-and-artificial-intelligence"
            target="_blank" rel="noopener noreferrer">
@@ -223,14 +228,10 @@ excerpt: "An overview of my teaching and thesis supervision."
     </div>
 
     <div class="teaching-card">
-      <h3>
-        MSc Data Science &amp; Society (DSS)
-      </h3>
-
+      <h3>MSc Data Science &amp; Society (DSS)</h3>
       <div class="teaching-meta">
         2022/23 &ndash; Present
       </div>
-
       <div class="teaching-links">
         <a href="https://www.tilburguniversity.edu/education/masters-programs/data-science-and-society"
            target="_blank" rel="noopener noreferrer">
@@ -255,7 +256,7 @@ excerpt: "An overview of my teaching and thesis supervision."
     </span>
   </div>
 
-  <div class="teaching-grid">
+  <div class="teaching-grid compact">
 
     <div class="teaching-card">
       <h3>Programming with C/C++</h3>
@@ -270,10 +271,8 @@ excerpt: "An overview of my teaching and thesis supervision."
 
       <div class="teaching-edition">
         <div class="teaching-edition-row">
-          <strong>Fall 2026</strong>
-          <span class="teaching-role">
-            Coordinator
-          </span>
+          Fall 2026
+          <span class="teaching-role">Coordinator</span>
         </div>
       </div>
 
@@ -307,13 +306,6 @@ excerpt: "An overview of my teaching and thesis supervision."
       <div class="teaching-edition">
         2025/26 &middot; Block 1
       </div>
-
-      <div class="teaching-links">
-        <a href="https://cmry.notion.site/Reproducibility-Model-Deployment-Course-Page-250a9a4bdc13804082c7cacc8e2ab2ae"
-           target="_blank" rel="noopener noreferrer">
-          Course page &#8599;
-        </a>
-      </div>
     </div>
 
     <div class="teaching-card">
@@ -329,10 +321,8 @@ excerpt: "An overview of my teaching and thesis supervision."
 
       <div class="teaching-edition">
         <div class="teaching-edition-row">
-          <strong>Spring 2026</strong>
-          <span class="teaching-role">
-            Co-coordinator
-          </span>
+          Spring 2026
+          <span class="teaching-role">Co-coordinator</span>
         </div>
       </div>
     </div>
@@ -355,88 +345,41 @@ excerpt: "An overview of my teaching and thesis supervision."
     BSc in Computer Engineering / Software Engineering
   </div>
 
-  <div class="teaching-grid">
+  <div class="teaching-grid compact">
 
     <div class="teaching-card">
       <h3>Principles of Data Mining</h3>
-
-      <div class="teaching-meta">
-        Spring 2020
-      </div>
-
-      <div class="teaching-role">
-        Coordinator
-      </div>
+      <div class="teaching-meta">Spring 2020</div>
+      <div class="teaching-role">Coordinator</div>
     </div>
 
     <div class="teaching-card">
       <h3>Natural Language Processing</h3>
-
-      <div class="teaching-meta">
-        Fall 2019
-      </div>
-
-      <div class="teaching-role">
-        Coordinator
-      </div>
-
-      <div class="teaching-links">
-        <a href="https://github.com/JoyeBright/NLP981"
-           target="_blank" rel="noopener noreferrer">
-          Course repository (NLP981) &#8599;
-        </a>
-      </div>
+      <div class="teaching-meta">Fall 2019</div>
+      <div class="teaching-role">Coordinator</div>
     </div>
 
     <div class="teaching-card">
       <h3>Database Lab</h3>
-
-      <div class="teaching-meta">
-        Spring 2019
-      </div>
-
-      <div class="teaching-role">
-        Coordinator
-      </div>
-
-      <div class="teaching-links">
-        <a href="https://github.com/JoyeBright/DBLab"
-           target="_blank" rel="noopener noreferrer">
-          Course repository (DBLab972) &#8599;
-        </a>
-      </div>
+      <div class="teaching-meta">Spring 2019</div>
+      <div class="teaching-role">Coordinator</div>
     </div>
 
     <div class="teaching-card">
       <h3>Operating Systems Lab</h3>
-
       <div class="teaching-meta">
         Spring 2019<br>
         Fall and Spring 2018
       </div>
-
-      <div class="teaching-role">
-        Coordinator
-      </div>
-
-      <div class="teaching-links">
-        <a href="https://github.com/JoyeBright/OSLab"
-           target="_blank" rel="noopener noreferrer">
-          Course repository (OSLab972) &#8599;
-        </a>
-      </div>
+      <div class="teaching-role">Coordinator</div>
     </div>
 
     <div class="teaching-card">
       <h3>Computer Workshop</h3>
-
       <div class="teaching-meta">
         Fall and Spring 2017
       </div>
-
-      <div class="teaching-role">
-        Coordinator
-      </div>
+      <div class="teaching-role">Coordinator</div>
     </div>
 
   </div>
@@ -454,24 +397,23 @@ excerpt: "An overview of my teaching and thesis supervision."
       Rasht, Iran &middot; 2016&ndash;2017
     </div>
 
-    <ul class="teaching-course-list">
-      <li>Web Development</li>
-      <li>PHP Programming</li>
-    </ul>
+    <div class="teaching-entry-courses">
+      Web Development &middot; PHP Programming
+    </div>
   </div>
 
   <div class="teaching-entry">
     <div class="teaching-entry-title">
-      Fanikaran (Iran TVTO)
+      Fanikaran (Iran Technical and Vocational Training Organization)
     </div>
 
     <div class="teaching-meta">
       Rasht, Iran &middot; 2013
     </div>
 
-    <ul class="teaching-course-list">
-      <li>Fundamentals of Computer Science</li>
-    </ul>
+    <div class="teaching-entry-courses">
+      Fundamentals of Computer Science
+    </div>
   </div>
 
 </div>
