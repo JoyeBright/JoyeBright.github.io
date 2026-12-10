@@ -112,10 +112,10 @@ excerpt: This page shows a list of Javad Pourmostafa's papers and talks.
 
 I have published under the name **Javad Pourmostafa Roshan Sharami**, where *Roshan Sharami* is a suffix added to my last name.
 
-<p class='pub-updated'><em>Page generated: December 09, 2026, 21:13 UTC · Google Scholar metrics retrieved: 2026-11-29T15:38:58+00:00</em></p>
+<p class='pub-updated'><em>Page generated: December 10, 2026, 22:56 UTC · Google Scholar metrics retrieved: 2026-12-10T22:56:25+00:00</em></p>
 
 <div class="pub-metrics">
-<div class="pub-metric-card"><div class="pub-metric-number">107</div><div class="pub-metric-label">Citations</div></div>
+<div class="pub-metric-card"><div class="pub-metric-number">109</div><div class="pub-metric-label">Citations</div></div>
 <div class="pub-metric-card"><div class="pub-metric-number">5</div><div class="pub-metric-label">h-index</div></div>
 <div class="pub-metric-card"><div class="pub-metric-number">3</div><div class="pub-metric-label">i10-index</div></div>
 <div class="pub-metric-card"><div class="pub-metric-number">15</div><div class="pub-metric-label">Publications</div></div>
@@ -200,10 +200,10 @@ I have published under the name **Javad Pourmostafa Roshan Sharami**, where *Ros
 <div class="pub-links"><a class="pub-btn" href="http://arxiv.org/abs/2303.00722" target="_blank" rel="noopener noreferrer">Paper</a></div>
 </div>
 
-<div class="pub-card" data-year="2022" data-citations="5">
+<div class="pub-card" data-year="2022" data-citations="6">
 <div class="pub-title">A Quality Estimation and Quality Evaluation Tool for the Translation Industry</div>
 <div class="pub-authors" title="E Murgolo, J Pourmostafa Roshan Sharami, D Shterionov">E Murgolo, J Pourmostafa Roshan Sharami, D Shterionov</div>
-<div class="pub-meta">Proceedings of the 23rd Annual Conference of the European Association for …, 2022 · 2022 · 5 citations</div>
+<div class="pub-meta">Proceedings of the 23rd Annual Conference of the European Association for …, 2022 · 2022 · 6 citations</div>
 </div>
 
 <div class="pub-card" data-year="2022" data-citations="2">
@@ -225,10 +225,10 @@ I have published under the name **Javad Pourmostafa Roshan Sharami**, where *Ros
 <div class="pub-meta">The 31st Meeting of Computational Linguistics in The Netherlands (CLIN 31), 2021 · 2021 · 4 citations</div>
 </div>
 
-<div class="pub-card" data-year="2020" data-citations="44">
+<div class="pub-card" data-year="2020" data-citations="45">
 <div class="pub-title">Deepsentipers: Novel deep learning models trained over proposed augmented persian sentiment corpus</div>
 <div class="pub-authors" title="JPMR Sharami, PA Sarabestani, SA Mirroshandel">JPMR Sharami, PA Sarabestani, SA Mirroshandel</div>
-<div class="pub-meta">arXiv preprint arXiv:2004.05328, 2020 · 2020 · 44 citations</div>
+<div class="pub-meta">arXiv preprint arXiv:2004.05328, 2020 · 2020 · 45 citations</div>
 </div>
 
 </div>

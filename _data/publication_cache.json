@@ -1,9 +1,9 @@
 {
   "version": 1,
   "scholar_id": "xqccd64AAAAJ",
-  "scholar_checked_at": "2026-11-29T15:38:58+00:00",
+  "scholar_checked_at": "2026-12-10T22:56:25+00:00",
   "data": {
-    "citedby": "107",
+    "citedby": "109",
     "hindex": "5",
     "i10index": "3",
     "publications": [
@@ -102,7 +102,7 @@
         "authors": "E Murgolo, J Pourmostafa Roshan Sharami, D Shterionov",
         "venue": "Proceedings of the 23rd Annual Conference of the European Association for …, 2022",
         "year": "2022",
-        "citations": "5",
+        "citations": "6",
         "url": "",
         "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xqccd64AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=xqccd64AAAAJ:aqlVkmm33-oC"
       },
@@ -138,11 +138,11 @@
         "authors": "JPMR Sharami, PA Sarabestani, SA Mirroshandel",
         "venue": "arXiv preprint arXiv:2004.05328, 2020",
         "year": "2020",
-        "citations": "44",
+        "citations": "45",
         "url": "",
         "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xqccd64AAAAJ&pagesize=100&sortby=pubdate&citation_for_view=xqccd64AAAAJ:86PQX7AUzd4C"
       }
     ],
-    "scholar_checked_at": "2026-11-29T15:38:58+00:00"
+    "scholar_checked_at": "2026-12-10T22:56:25+00:00"
   }
 }
