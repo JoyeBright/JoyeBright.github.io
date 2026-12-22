@@ -112,13 +112,13 @@ excerpt: This page shows a list of Javad Pourmostafa's papers and talks.
 
 I have published under the name **Javad Pourmostafa Roshan Sharami**, where *Roshan Sharami* is a suffix added to my last name.
 
-<p class='pub-updated'><em>Page generated: December 21, 2026, 15:37 UTC · Google Scholar metrics retrieved: 2026-12-10T22:56:25+00:00</em></p>
+<p class='pub-updated'><em>Page generated: December 22, 2026, 14:13 UTC · Google Scholar metrics retrieved: 2026-12-22T14:13:38+00:00</em></p>
 
 <div class="pub-metrics">
-<div class="pub-metric-card"><div class="pub-metric-number">109</div><div class="pub-metric-label">Citations</div></div>
+<div class="pub-metric-card"><div class="pub-metric-number">111</div><div class="pub-metric-label">Citations</div></div>
 <div class="pub-metric-card"><div class="pub-metric-number">5</div><div class="pub-metric-label">h-index</div></div>
 <div class="pub-metric-card"><div class="pub-metric-number">3</div><div class="pub-metric-label">i10-index</div></div>
-<div class="pub-metric-card"><div class="pub-metric-number">15</div><div class="pub-metric-label">Publications</div></div>
+<div class="pub-metric-card"><div class="pub-metric-number">17</div><div class="pub-metric-label">Publications</div></div>
 </div>
 
 <div class="pub-toolbar">
@@ -152,18 +152,18 @@ I have published under the name **Javad Pourmostafa Roshan Sharami**, where *Ros
 <div class="pub-links"><a class="pub-btn" href="https://doi.org/10.26615/978-954-452-098-4-111" target="_blank" rel="noopener noreferrer">Paper</a></div>
 </div>
 
-<div class="pub-card" data-year="2025" data-citations="1">
-<div class="pub-title"><a class="pub-title-link" href="https://doi.org/10.1007/978-3-032-07109-5_8" target="_blank" rel="noopener noreferrer">Improving Medical Waste Classification with Hybrid Capsule Networks</a></div>
-<div class="pub-authors" title="B Broek, JPR Sharami">B Broek, JPR Sharami</div>
-<div class="pub-meta">Intelligent Systems Conference, 95-114, 2025 · 2025 · 1 citations</div>
-<div class="pub-links"><a class="pub-btn" href="https://doi.org/10.1007/978-3-032-07109-5_8" target="_blank" rel="noopener noreferrer">Paper</a></div>
-</div>
-
 <div class="pub-card" data-year="2025" data-citations="2">
 <div class="pub-title"><a class="pub-title-link" href="https://doi.org/10.1007/978-3-031-99958-1_27" target="_blank" rel="noopener noreferrer">Integrating SAINT with Tree-Based Models: A Case Study in Employee Attrition Prediction</a></div>
 <div class="pub-authors" title="A Derrazi, J Pourmostafa Roshan Sharami">A Derrazi, J Pourmostafa Roshan Sharami</div>
 <div class="pub-meta">Intelligent Systems Conference, 397-417, 2025 · 2025 · 2 citations</div>
 <div class="pub-links"><a class="pub-btn" href="https://doi.org/10.1007/978-3-031-99958-1_27" target="_blank" rel="noopener noreferrer">Paper</a></div>
+</div>
+
+<div class="pub-card" data-year="2025" data-citations="1">
+<div class="pub-title"><a class="pub-title-link" href="https://doi.org/10.1007/978-3-032-07109-5_8" target="_blank" rel="noopener noreferrer">Improving Medical Waste Classification with Hybrid Capsule Networks</a></div>
+<div class="pub-authors" title="B Broek, JPR Sharami">B Broek, JPR Sharami</div>
+<div class="pub-meta">Intelligent Systems Conference, 95-114, 2025 · 2025 · 1 citations</div>
+<div class="pub-links"><a class="pub-btn" href="https://doi.org/10.1007/978-3-032-07109-5_8" target="_blank" rel="noopener noreferrer">Paper</a></div>
 </div>
 
 <div class="pub-card" data-year="2024" data-citations="2">
@@ -179,10 +179,10 @@ I have published under the name **Javad Pourmostafa Roshan Sharami**, where *Ros
 <div class="pub-links"><a class="pub-btn" href="https://doi.org/10.1007/978-3-031-47718-8_2" target="_blank" rel="noopener noreferrer">Paper</a></div>
 </div>
 
-<div class="pub-card" data-year="2023" data-citations="3">
-<div class="pub-title"><a class="pub-title-link" href="https://research.tilburguniversity.edu/files/75655856/A_Python_Tool_for_Selecting_Domain-Specific_Data_in_Machine_Translation.pdf" target="_blank" rel="noopener noreferrer">A Python Tool for Selecting Domain-Specific Data in Machine Translation</a></div>
+<div class="pub-card" data-year="2023" data-citations="4">
+<div class="pub-title"><a class="pub-title-link" href="https://research.tilburguniversity.edu/files/75655856/A_Python_Tool_for_Selecting_Domain-Specific_Data_in_Machine_Translation.pdf" target="_blank" rel="noopener noreferrer">A Python tool for selecting domain-specific data in machine translation</a></div>
 <div class="pub-authors" title="JPR Sharami, D Shterionov, P Spronck">JPR Sharami, D Shterionov, P Spronck</div>
-<div class="pub-meta">Proceedings of the 1st Workshop on Open Community-Driven Machine Translation …, 2023 · 2023 · 3 citations</div>
+<div class="pub-meta">Proceedings of the 1st workshop on open community-driven machine translation …, 2023 · 2023 · 4 citations</div>
 <div class="pub-links"><a class="pub-btn" href="https://research.tilburguniversity.edu/files/75655856/A_Python_Tool_for_Selecting_Domain-Specific_Data_in_Machine_Translation.pdf" target="_blank" rel="noopener noreferrer">Paper</a></div>
 </div>
 
@@ -200,10 +200,16 @@ I have published under the name **Javad Pourmostafa Roshan Sharami**, where *Ros
 <div class="pub-links"><a class="pub-btn" href="http://arxiv.org/abs/2303.00722" target="_blank" rel="noopener noreferrer">Paper</a></div>
 </div>
 
+<div class="pub-card" data-year="2022" data-citations="0">
+<div class="pub-title">Quality Estimation for the Translation Industry–Data Challenges</div>
+<div class="pub-authors" title="JPR Sharami, E Murgolo, D Shterionov">JPR Sharami, E Murgolo, D Shterionov</div>
+<div class="pub-meta">The 32nd Meeting of Computational Linguistics in The Netherlands, 2022 · 2022 · 0 citations</div>
+</div>
+
 <div class="pub-card" data-year="2022" data-citations="6">
-<div class="pub-title">A Quality Estimation and Quality Evaluation Tool for the Translation Industry</div>
-<div class="pub-authors" title="E Murgolo, J Pourmostafa Roshan Sharami, D Shterionov">E Murgolo, J Pourmostafa Roshan Sharami, D Shterionov</div>
-<div class="pub-meta">Proceedings of the 23rd Annual Conference of the European Association for …, 2022 · 2022 · 6 citations</div>
+<div class="pub-title">A quality estimation and quality evaluation tool for the translation industry</div>
+<div class="pub-authors" title="E Murgolo, JPR Sharami, D Shterionov">E Murgolo, JPR Sharami, D Shterionov</div>
+<div class="pub-meta">Proceedings of the 23rd annual conference of the European association for …, 2022 · 2022 · 6 citations</div>
 </div>
 
 <div class="pub-card" data-year="2022" data-citations="2">
@@ -212,17 +218,23 @@ I have published under the name **Javad Pourmostafa Roshan Sharami**, where *Ros
 <div class="pub-meta">The 32nd Meeting of Computational Linguistics in The Netherlands, CLIN, 2022 · 2022 · 2 citations</div>
 </div>
 
-<div class="pub-card" data-year="2021" data-citations="18">
+<div class="pub-card" data-year="2021" data-citations="19">
 <div class="pub-title"><a class="pub-title-link" href="https://www.clinjournal.org/index/article/view/137" target="_blank" rel="noopener noreferrer">Selecting parallel in-domain sentences for neural machine translation using monolingual texts</a></div>
 <div class="pub-authors" title="JPR Sharami, D Shterionov, P Spronck">JPR Sharami, D Shterionov, P Spronck</div>
-<div class="pub-meta">arXiv preprint arXiv:2112.06096, 2021 · 2021 · 18 citations</div>
+<div class="pub-meta">arXiv preprint arXiv:2112.06096, 2021 · 2021 · 19 citations</div>
 <div class="pub-links"><a class="pub-btn" href="https://www.clinjournal.org/index/article/view/137" target="_blank" rel="noopener noreferrer">Paper</a></div>
 </div>
 
 <div class="pub-card" data-year="2021" data-citations="4">
-<div class="pub-title">A Novel Pipeline for Domain Detection and Selecting In-domain Sentences in Machine Translation Systems</div>
-<div class="pub-authors" title="J Pourmostafa Roshan Sharami, D Shterionov, P Spronck">J Pourmostafa Roshan Sharami, D Shterionov, P Spronck</div>
+<div class="pub-title">A novel pipeline for domain detection and selecting in-domain sentences in machine translation systems</div>
+<div class="pub-authors" title="JPR Sharami, D Shterionov, P Spronck">JPR Sharami, D Shterionov, P Spronck</div>
 <div class="pub-meta">The 31st Meeting of Computational Linguistics in The Netherlands (CLIN 31), 2021 · 2021 · 4 citations</div>
+</div>
+
+<div class="pub-card" data-year="2021" data-citations="2">
+<div class="pub-title">Selecting Parallel In-domain Sentences for Neural Machine Translation Using Monolingual Texts. arXiv e-prints, page</div>
+<div class="pub-authors" title="J Pourmostafa Roshan Sharami, D Shterionov, P Spronck">J Pourmostafa Roshan Sharami, D Shterionov, P Spronck</div>
+<div class="pub-meta">arXiv preprint arXiv:2112.06096, 2021 · 2021 · 2 citations</div>
 </div>
 
 <div class="pub-card" data-year="2020" data-citations="45">
